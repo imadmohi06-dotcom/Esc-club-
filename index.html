@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESC Club | نادي قادة الشباب</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(145deg,#f7f6f1,#e5efed);
+color:#173b39;
+min-height:100vh;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+padding:30px 18px;
+}
+
+.card{
+background:white;
+border-radius:28px;
+padding:28px 20px;
+text-align:center;
+box-shadow:0 15px 45px rgba(0,70,66,.15);
+}
+
+.logo{
+font-size:45px;
+margin-bottom:5px;
+}
+
+h1{
+margin:5px 0;
+color:#006561;
+}
+
+.subtitle{
+color:#607774;
+margin-bottom:25px;
+}
+
+.phone{
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#f0f7f5;
+border-radius:16px;
+padding:12px;
+margin-bottom:25px;
+direction:ltr;
+}
+
+.phone strong{
+color:#006561;
+font-size:18px;
+}
+
+.copy{
+border:0;
+background:#b27e23;
+color:white;
+padding:9px 13px;
+border-radius:10px;
+font-weight:bold;
+}
+
+.social{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px;
+margin-bottom:20px;
+}
+
+.social a{
+text-decoration:none;
+color:#006561;
+background:#fff;
+border:1px solid #dce9e7;
+border-radius:18px;
+padding:20px 10px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,70,66,.07);
+}
+
+.icon{
+display:block;
+font-size:30px;
+margin-bottom:8px;
+}
+
+.join{
+display:block;
+text-decoration:none;
+background:#006561;
+color:white;
+padding:16px;
+border-radius:17px;
+font-size:17px;
+font-weight:bold;
+}
+
+.email{
+margin-top:18px;
+font-size:13px;
+color:#687c79;
+direction:ltr;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="logo">🏛️</div>
+
+<h1>ESC Club</h1>
+
+<div class="subtitle">نادي قادة الشباب</div>
+
+<div class="phone">
+<strong>0674496154</strong>
+<button class="copy" onclick="copyNumber()">نسخ</button>
+</div>
+
+<div class="social">
+
+<a href="https://www.instagram.com/escactivities/" target="_blank">
+<span class="icon">📸</span>
+Instagram
+</a>
+
+<a href="https://www.facebook.com/share/14mJ9HMPkPu/" target="_blank">
+<span class="icon">📘</span>
+Facebook
+</a>
+
+<a href="https://www.tiktok.com/@esc.club6" target="_blank">
+<span class="icon">🎵</span>
+TikTok
+</a>
+
+<a href="mailto:escactivities69@gmail.com">
+<span class="icon">✉️</span>
+Email
+</a>
+
+</div>
+
+<a class="join"
+href="https://forms.gle/ibG5dKnb1GyoyC1p7"
+target="_blank">
+📝 الانخراط في ESC Club
+</a>
+
+<div class="email">
+escactivities69@gmail.com
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function copyNumber(){
+
+navigator.clipboard.writeText("0674496154");
+
+alert("تم نسخ رقم الهاتف ✓");
+
+}
+
+</script>
+
+</body>
+</html>
